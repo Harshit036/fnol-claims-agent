@@ -1,0 +1,16 @@
+Policy Number: AUTO-77742
+Policyholder Name: Sarah Mitchell
+Effective Dates: 01/01/2026 - 12/31/2026
+Date of Loss: 04/15/2026
+Time of Loss: 02:45 PM
+Location of Loss: 312 Oak Boulevard, Chicago, IL 60601
+Description of Accident: Driver and front-seat passenger sustained neck and back injuries after the vehicle was rear-ended at a red light. Ambulance called to scene.
+Claimant: Sarah Mitchell
+Third Parties: James Kowalski, driver of striking vehicle
+Contact Details: sarah.mitchell@email.com, 773-555-0230
+Asset Type: Vehicle
+VIN: 1G1BE5SM8H7168042
+Estimated Damage: $18,500
+Claim Type: Injury
+Attachments: medical_report.pdf, police_report.pdf, scene_photos.zip
+Initial Estimate: $18,500

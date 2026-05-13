@@ -1,0 +1,16 @@
+Policy Number: COM-33871
+Policyholder Name: Apex Logistics Inc.
+Effective Dates: 06/01/2025 - 05/31/2026
+Date of Loss: 05/05/2026
+Time of Loss: 06:20 AM
+Location of Loss: I-95 Mile Marker 142, Woodbridge, NJ 07095
+Description of Accident: Commercial delivery truck was sideswiped by a merging vehicle on the interstate. No injuries reported. Both vehicles were drivable.
+Claimant: Apex Logistics Inc.
+Third Parties: Riverside Trucking Co., driver name unknown
+Contact Details: claims@apexlogistics.com, 201-555-0310
+Asset Type: Vehicle
+VIN: 3AKJHHDR4JSJA8392
+Estimated Damage: $42,000
+Claim Type: Auto physical damage
+Attachments: police_report.pdf, truck_photos.zip, repair_estimate.pdf
+Initial Estimate: $42,000

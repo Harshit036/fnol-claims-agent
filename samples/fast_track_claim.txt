@@ -1,0 +1,16 @@
+Policy Number: AUTO-12345
+Policyholder Name: Priya Sharma
+Effective Dates: 01/01/2026 - 12/31/2026
+Date of Loss: 03/14/2026
+Time of Loss: 09:30 AM
+Location of Loss: 221 Market Street, San Francisco, CA 94103
+Description of Accident: Rear bumper was damaged in a low speed parking collision.
+Claimant: Priya Sharma
+Third Parties: None
+Contact Details: priya@example.com, 415-555-0199
+Asset Type: Vehicle
+VIN: 1HGCM82633A004352
+Estimated Damage: $4,800
+Claim Type: Auto physical damage
+Attachments: police_report.pdf, vehicle_photos.zip
+Initial Estimate: $4,800

@@ -1,0 +1,16 @@
+Policy Number: AUTO-88991
+Policyholder Name: Jordan Lee
+Effective Dates: 01/01/2026 - 12/31/2026
+Date of Loss: 04/02/2026
+Time of Loss: 11:15 PM
+Location of Loss: 88 Lake Road, Austin, TX 78701
+Description of Accident: The damage pattern appears inconsistent with the reported collision and may be staged.
+Claimant: Jordan Lee
+Third Parties: Unknown driver
+Contact Details: jordan@example.com, 512-555-0144
+Asset Type: Vehicle
+VIN: 2T1BURHE5JC034589
+Estimated Damage: $12,500
+Claim Type: Auto physical damage
+Attachments: scene_photos.zip
+Initial Estimate: $12,500

@@ -1,0 +1,12 @@
+Policy Number: AUTO-55510
+Policyholder Name: Morgan Patel
+Effective Dates: 01/01/2026 - 12/31/2026
+Date of Loss: 02/10/2026
+Location of Loss: 5 Pine Avenue, Denver, CO 80202
+Description of Accident: Front quarter panel and headlamp were damaged.
+Claimant: Morgan Patel
+Contact Details: 303-555-0188
+Asset Type: Vehicle
+VIN: 5NMS3CAD8LH123456
+Estimated Damage: $8,000
+Claim Type: Auto physical damage
