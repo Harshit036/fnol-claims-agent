@@ -1,5 +1,7 @@
 # Autonomous FNOL Claims Processing Agent
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://fnol-claims-agent.streamlit.app/)
+
 A lightweight, fully-Python agent that reads First Notice of Loss (FNOL) documents (PDF or TXT), extracts all required fields, detects missing or inconsistent data, classifies the claim, and routes it to the correct workflow — all presented through a Streamlit web UI.
 
 ---
